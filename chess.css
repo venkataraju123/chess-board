@@ -1,0 +1,29 @@
+.contain{
+    width: 560px;
+    margin-left: 30%;
+}
+img{
+    padding: 9px;
+}
+.row-e{
+    display: flex;
+}
+.row-o{
+    display: flex;
+}
+.rowe{
+    width: 70px;
+    height: 70px;
+    background-color: beige;
+}
+.rowe:nth-child(even){
+    background-color:skyblue;
+}
+.rowo{
+    width: 70px;
+    height: 70px;
+    background-color: beige;
+}
+.rowo:nth-child(odd){
+    background-color: skyblue;
+}
